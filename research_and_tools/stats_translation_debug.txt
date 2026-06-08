@@ -1,0 +1,30 @@
+Original EN: الضرر: {0} ({1})
+Original AR: الضرر: {0} ({1})
+  Default Bidi: ({1}) {0} :ﺭﺮﻀﻟﺍ
+  RTL Bidi (R): ({1}) {0} :ﺭﺮﻀﻟﺍ
+  LTR Bidi (L): 1}) {0} :ﺭﺮﻀﻟﺍ})
+
+Original EN: {0} weapons
+Original AR: أسلحة {0}
+  Default Bidi: {0} ﺔﺤﻠﺳﺃ
+  RTL Bidi (R): {0} ﺔﺤﻠﺳﺃ
+  LTR Bidi (L): 0} ﺔﺤﻠﺳﺃ}
+
+Original EN: Deals [color=red]{0}[/color] damage
+Original AR: يلحق [color=red]{0}[/color] ضرر
+  Default Bidi: ﺭﺮﺿ [color=red]{0}[/color] ﻖﺤﻠﻳ
+  RTL Bidi (R): ﺭﺮﺿ [color=red]{0}[/color] ﻖﺤﻠﻳ
+  LTR Bidi (L): ﻖﺤﻠﻳ [color=red]{0}[/color] ﺭﺮﺿ
+
+Original EN: Level {0}
+Original AR: المستوى {0}
+  Default Bidi: {0} ﻯﻮﺘﺴﻤﻟﺍ
+  RTL Bidi (R): {0} ﻯﻮﺘﺴﻤﻟﺍ
+  LTR Bidi (L): 0} ﻯﻮﺘﺴﻤﻟﺍ}
+
+Original EN: Critical: {0} ({1}% chance)
+Original AR: ضربة حرجة: {0} (احتمال {1}%)
+  Default Bidi: (%{1} ﻝﺎﻤﺘﺣﺍ) {0} :ﺔﺟﺮﺣ ﺔﺑﺮﺿ
+  RTL Bidi (R): (%{1} ﻝﺎﻤﺘﺣﺍ) {0} :ﺔﺟﺮﺣ ﺔﺑﺮﺿ
+  LTR Bidi (L): 1} ﻝﺎﻤﺘﺣﺍ) {0} :ﺔﺟﺮﺣ ﺔﺑﺮﺿ}%)
+
